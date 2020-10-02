@@ -1,4 +1,4 @@
-`const float DefaultFontSize = 1.0f;
+const float DefaultFontSize = 1.0f;
 const string PanelPrefix = "ShowResources_";
 List<string> ProcessingItemTypes = new List<string>{
 	"Ore",
@@ -126,4 +126,4 @@ class ItemTypeProcess
 		Panels = new SortedList<string, IMyTextPanel>();
 		TypeAmounts = new Dictionary<string, float>();
 	}
-}`
+}
